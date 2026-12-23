@@ -1,0 +1,292 @@
+[
+  {
+    "title": "Housing, in two dimensions",
+    "category": "Housing",
+    "caption": "Bivariate cartography combining median appraised value and distance from Texas A&M. Includes the final ArcGIS layout and a report layout.",
+    "source": "https://drive.google.com/file/d/1fTwELYXia4mn0mFD0E_zAIZ6JbzGa37B/view",
+    "images": [
+      {
+        "label": "Final ArcGIS layout",
+        "src": "/assets/map-288ecad5bf19e143.webp"
+      },
+      {
+        "label": "Report layout",
+        "src": "/assets/map-e421fcf53cb899ba.webp"
+      }
+    ],
+    "id": "bivariate"
+  },
+  {
+    "title": "Distance from campus",
+    "category": "Housing",
+    "caption": "The study area divided into 0–2, 2–5, and 5+ mile bands. These fixed distance bands are different from the bivariate map’s low / medium / high distance classes.",
+    "source": "https://drive.google.com/file/d/1PUKk3jRZFtb2GSPpzXWKSA-hXD9NACPq/view",
+    "images": [
+      {
+        "label": "Final ArcGIS layout",
+        "src": "/assets/map-abfb071a26a9c19a.webp"
+      },
+      {
+        "label": "Report layout",
+        "src": "/assets/map-4ebbedb37c04cf96.webp"
+      }
+    ],
+    "id": "distance"
+  },
+  {
+    "title": "The housing analysis",
+    "category": "Housing",
+    "caption": "One parcel map and three supporting statistical charts. This work connects spatial patterns with data analysis; appraised values are distinct from sale prices.",
+    "source": "https://drive.google.com/file/d/1S80oHDXjz__ykQi4L3oFCKT6TaZ-YDMf/view",
+    "images": [
+      {
+        "label": "Parcel map",
+        "src": "/assets/map-c40684fcd48aa063.webp"
+      },
+      {
+        "label": "Distance-group boxplot",
+        "src": "/assets/map-cd56a0cfe149685e.webp"
+      },
+      {
+        "label": "Adjusted prediction",
+        "src": "/assets/map-8da01011048f67b5.webp"
+      },
+      {
+        "label": "Value distribution",
+        "src": "/assets/map-c0ec7c31db7d2791.webp"
+      }
+    ],
+    "id": "analysis"
+  },
+  {
+    "title": "Texas storm-surge atlas",
+    "category": "Hazards",
+    "caption": "A 22-county map series combining storm-surge depth with graduated symbols for seniors in poverty. Counts describe people, not poverty rates. These are coursework scenario maps, not live forecasts or evacuation guidance.",
+    "source": "https://drive.google.com/file/d/1aAtZoi1IZJ97GaZ8IUia4cIrwnqjIDOM/view",
+    "images": [
+      {
+        "label": "Aransas County",
+        "src": "/assets/map-8095164522bddaf3.webp"
+      },
+      {
+        "label": "Brazoria County",
+        "src": "/assets/map-e200b2e8b7c88362.webp"
+      },
+      {
+        "label": "Calhoun County",
+        "src": "/assets/map-e4fcb840d8f631b0.webp"
+      },
+      {
+        "label": "Cameron County",
+        "src": "/assets/map-e72706ce13bfc761.webp"
+      },
+      {
+        "label": "Chambers County",
+        "src": "/assets/map-20445610bd4bf15f.webp"
+      },
+      {
+        "label": "Galveston County",
+        "src": "/assets/map-ccb9b87947c792dd.webp"
+      },
+      {
+        "label": "Hardin County",
+        "src": "/assets/map-95a208476b7a3901.webp"
+      },
+      {
+        "label": "Harris County",
+        "src": "/assets/map-e528a5fd8f20104e.webp"
+      },
+      {
+        "label": "Jackson County",
+        "src": "/assets/map-c44d1e365fe60197.webp"
+      },
+      {
+        "label": "Jasper County",
+        "src": "/assets/map-a0d67ae9e7330474.webp"
+      },
+      {
+        "label": "Jefferson County",
+        "src": "/assets/map-8754e1a3d720e506.webp"
+      },
+      {
+        "label": "Kenedy County",
+        "src": "/assets/map-60a73501248b11b1.webp"
+      },
+      {
+        "label": "Kleberg County",
+        "src": "/assets/map-f0ed6f7824767bf3.webp"
+      },
+      {
+        "label": "Liberty County",
+        "src": "/assets/map-7f0db7b599d543fb.webp"
+      },
+      {
+        "label": "Matagorda County",
+        "src": "/assets/map-909530e08fe67a27.webp"
+      },
+      {
+        "label": "Newton County",
+        "src": "/assets/map-fad5c79a7fb0c5e7.webp"
+      },
+      {
+        "label": "Nueces County",
+        "src": "/assets/map-8270c50625a1da63.webp"
+      },
+      {
+        "label": "Orange County",
+        "src": "/assets/map-e4600822b39be77c.webp"
+      },
+      {
+        "label": "Refugio County",
+        "src": "/assets/map-a15b47f44b8ee9c3.webp"
+      },
+      {
+        "label": "San Patricio County",
+        "src": "/assets/map-78914fc6b9fcd5cf.webp"
+      },
+      {
+        "label": "Victoria County",
+        "src": "/assets/map-cd3fa774053a1254.webp"
+      },
+      {
+        "label": "Willacy County",
+        "src": "/assets/map-79dfb13eb5f311bd.webp"
+      }
+    ],
+    "id": "surge"
+  },
+  {
+    "title": "Valles Caldera",
+    "category": "Terrain",
+    "caption": "Hunting and fishing areas at Valles Caldera National Preserve. A layered reference map with terrain, access routes, area boundaries and a location inset.",
+    "source": "https://drive.google.com/file/d/11SNNafFeNXZK9rZndmR-LyvQBQZS13yg/view",
+    "images": [
+      {
+        "label": "Preserve map",
+        "src": "/assets/map-ab98eee28a71f0d1.webp"
+      }
+    ],
+    "id": "valles"
+  },
+  {
+    "title": "Housing affordability",
+    "category": "Thematic",
+    "caption": "Mortgage payments for a median-priced home as a percentage of median household income, 2023. The final layout uses a sequential blue scale; classification experiments reveal how break choices change the visual story.",
+    "source": "https://drive.google.com/file/d/1TdDWD0INRfr3ZsGmkl_dCRpABviblGA6/view",
+    "images": [
+      {
+        "label": "Final layout",
+        "src": "/assets/map-6683a36d500bdbe7.webp"
+      },
+      {
+        "label": "Natural Breaks",
+        "src": "/assets/map-8ac5d4ab8fe6825d.webp"
+      },
+      {
+        "label": "Quantile",
+        "src": "/assets/map-6908207ce6f35839.webp"
+      },
+      {
+        "label": "Equal Interval",
+        "src": "/assets/map-78b643db2cc4362e.webp"
+      },
+      {
+        "label": "Geometric",
+        "src": "/assets/map-e504632adb0ac568.webp"
+      },
+      {
+        "label": "Standard Deviation",
+        "src": "/assets/map-b7ea62b741459574.webp"
+      }
+    ],
+    "id": "affordability"
+  },
+  {
+    "title": "Population change",
+    "category": "Thematic",
+    "caption": "County-level compound annual population growth, 2020–2023. A diverging palette distinguishes decline from growth.",
+    "source": "https://drive.google.com/file/d/1IX88loeA739rkdKdOa2FdVGHZph-KXOg/view",
+    "images": [
+      {
+        "label": "Population growth",
+        "src": "/assets/map-416966d408fa0ab8.webp"
+      }
+    ],
+    "id": "growth"
+  },
+  {
+    "title": "Generation Alpha: normalize first",
+    "category": "Thematic",
+    "caption": "Two ArcGIS maps comparing population counts with normalized values to show how the choice of denominator changes the geographic pattern.",
+    "source": "https://drive.google.com/file/d/1kXX8KhRxQ3BeZozXRZ9MB1eO-69xogAs/view",
+    "images": [
+      {
+        "label": "Normalized view",
+        "src": "/assets/map-5404d9dd5c7fde64.webp"
+      },
+      {
+        "label": "Raw counts",
+        "src": "/assets/map-4cb8afe9f751288c.webp"
+      }
+    ],
+    "id": "generation"
+  },
+  {
+    "title": "Land-cover generalization",
+    "category": "Land cover",
+    "caption": "NLCD processing for a dasymetric election-mapping workflow: reclassify, apply a majority filter, then clean boundaries. Smoothing improves legibility but can remove small real patches of developed land.",
+    "source": "https://drive.google.com/file/d/1xEQD88kX8nIZR_g6B2Ls2WcUHSTzEaeV/view",
+    "images": [
+      {
+        "label": "NLCD Raster",
+        "src": "/assets/map-321134bd7591a367.webp"
+      },
+      {
+        "label": "Reclass NLCD",
+        "src": "/assets/map-99830d88293df772.webp"
+      },
+      {
+        "label": "MajorityFilter NLCD",
+        "src": "/assets/map-87ff41a49b30be9e.webp"
+      },
+      {
+        "label": "BoundaryClean NLCD",
+        "src": "/assets/map-25c03fb021bc8cc7.webp"
+      }
+    ],
+    "id": "landcover"
+  },
+  {
+    "title": "Lagos: measuring urban expansion",
+    "category": "African urbanization",
+    "caption": "Six maps from my African urbanization project. My component focused on urban growth measurement and mapping extent and flow, using Pair 1 physical urban footprints (Bingqian Chen). The workflow used AI-assisted Python analysis and ArcGIS map exports. Observation years represent multi-year imagery composites. Epoch colors indicate first mapped city inclusion, not construction dates; the corridor map is an exploratory test, not evidence that roads caused growth. Early imagery and changing city membership limit interpretation.",
+    "source": "#lagos-case",
+    "images": [
+      {
+        "label": "Urban extent across observation years",
+        "src": "/assets/map-401b726a9b445c69.webp"
+      },
+      {
+        "label": "Expansion: 2000-2010",
+        "src": "/assets/map-3ad0a19738af9027.webp"
+      },
+      {
+        "label": "Expansion: 2010-2018",
+        "src": "/assets/map-1489f3ff433c9860.webp"
+      },
+      {
+        "label": "Expansion: 2018-2024",
+        "src": "/assets/map-0b3f91f267aa8c92.webp"
+      },
+      {
+        "label": "First mapped inclusion by epoch",
+        "src": "/assets/map-e31f75022d5e0e20.webp"
+      },
+      {
+        "label": "Candidate growth corridors (exploratory test)",
+        "src": "/assets/map-dc16228800707e6c.webp"
+      }
+    ],
+    "id": "lagos"
+  }
+]
